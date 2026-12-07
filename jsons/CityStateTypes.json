@@ -32,7 +32,7 @@
 {
   "name": "Military",
   "friendBonusUniques": ["[+1 Gold] <in [in all cities] cities>"]
-  "allyBonusUniques": ["Provides military units every ≈[17] turns"]
+  "allyBonusUniques": ["Provides [{Military} {Land}] units every ≈[17] turns"]
   "color": [240, 10, 10],
 }
 ]
